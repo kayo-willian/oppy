@@ -11,7 +11,7 @@ Oppy is a self-hosted monitor that checks public opportunity listings at regular
 [![Telegram bot](https://img.shields.io/badge/Telegram-bot-2987ac?style=flat)](https://core.telegram.org/bots)
 [![Tests](https://img.shields.io/github/actions/workflow/status/kayo-willian/oppy/tests.yml?branch=main&label=tests&style=flat)](https://github.com/kayo-willian/oppy/actions/workflows/tests.yml)
 
-[Português (Brasil)](pt-BR/README.md) · [Quick start](#quick-start) · [Configuration](#configuration) · [Contributing](#contributing) · [Changelog](CHANGELOG.md)
+[Português (Brasil)](pt-BR/README.md) · [Quick start](#quick-start) · [Configuration](#configuration) · [Limitations](#limitations) · [Contributing](#contributing) · [Changelog](CHANGELOG.md)
 
 Oppy is an independent personal project released under the MIT license. Senac Pará is an information source, not a partner or maintainer. Contributions are welcome; development and review times are not guaranteed.
 
